@@ -1,0 +1,194 @@
+.showcase-section {
+  background: var(--apple-bg-white);
+  padding: 52px 0 36px;
+  overflow: hidden;
+  --slide-w: min(940px, 84vw);
+}
+
+.showcase-heading-wrap {
+  max-width: 980px;
+  margin: 0 auto 24px;
+  padding: 0 22px;
+  text-align: center;
+}
+
+.showcase-heading {
+  font-size: clamp(28px, 3.4vw, 42px);
+  color: var(--apple-text-dark);
+}
+
+.showcase-sub {
+  margin: 8px 0 0;
+  font-size: 17px;
+  color: var(--apple-text-muted);
+}
+
+.carousel-viewport {
+  position: relative;
+  width: 100%;
+  padding-left: calc(50% - (var(--slide-w) / 2));
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.65s var(--apple-spring);
+  will-change: transform;
+}
+
+.carousel-slide {
+  flex: 0 0 var(--slide-w);
+  min-height: 360px;
+  border-radius: 20px;
+  padding: 38px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #ffffff;
+  opacity: 0.45;
+  transform: scale(0.975);
+  transition: opacity 0.45s var(--apple-ease), transform 0.45s var(--apple-ease);
+  cursor: pointer;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+}
+
+.carousel-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide-content {
+  max-width: 660px;
+}
+
+.slide-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 10px;
+}
+
+.slide-title {
+  font-size: clamp(26px, 3.2vw, 38px);
+  color: #ffffff;
+}
+
+.slide-desc {
+  margin: 12px 0 22px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(245, 245, 247, 0.88);
+}
+
+.slide-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.slide-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.slide-metric-pill {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 980px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(29, 29, 31, 0.65);
+  backdrop-filter: blur(12px);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  transition: background-color 0.2s var(--apple-ease);
+}
+
+.carousel-arrow:hover {
+  background: rgba(29, 29, 31, 0.9);
+}
+
+.carousel-arrow-left {
+  left: 18px;
+}
+
+.carousel-arrow-right {
+  right: 18px;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: #d2d2d7;
+  cursor: pointer;
+  transition: background-color 0.2s var(--apple-ease), transform 0.2s var(--apple-ease);
+}
+
+.carousel-dot.active {
+  background: #1d1d1f;
+  transform: scale(1.2);
+}
+
+.carousel-play-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  background: transparent;
+  color: var(--apple-text-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .carousel-slide {
+    padding: 26px 22px;
+    min-height: 320px;
+  }
+  .carousel-arrow {
+    display: none;
+  }
+}
+

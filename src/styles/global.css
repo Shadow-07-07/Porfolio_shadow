@@ -1,0 +1,232 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  background-color: var(--apple-bg-white);
+  color: var(--apple-text-dark);
+  line-height: 1.47059;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 2px;
+}
+
+/* Apple Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--apple-ease), transform 0.8s var(--apple-spring);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Apple Typography Helpers */
+.apple-headline {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.07143;
+  margin: 0;
+}
+
+.apple-subhead {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.004em;
+  line-height: 1.14286;
+  margin: 0;
+}
+
+.apple-intelligence-gradient {
+  background: linear-gradient(94deg, #2997ff 0%, #7d6eff 45%, #d65db1 78%, #ff6e7f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Apple Signature Pill CTAs */
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.apple-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--apple-radius-pill);
+  font-size: 17px;
+  line-height: 1.17648;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  padding: 11px 22px;
+  min-width: 28px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.24s var(--apple-ease),
+    color 0.24s var(--apple-ease),
+    border-color 0.24s var(--apple-ease),
+    transform 0.2s var(--apple-ease);
+}
+
+.apple-btn:active {
+  transform: scale(0.98);
+}
+
+.apple-btn-primary {
+  background-color: var(--apple-blue);
+  color: #ffffff;
+}
+
+.apple-btn-primary:hover {
+  background-color: var(--apple-blue-hover);
+}
+
+.apple-btn-outline-light {
+  background-color: transparent;
+  color: var(--apple-blue-link);
+  border-color: var(--apple-blue-link);
+}
+
+.apple-btn-outline-light:hover {
+  background-color: var(--apple-blue);
+  border-color: var(--apple-blue);
+  color: #ffffff;
+}
+
+.apple-btn-outline-dark {
+  background-color: transparent;
+  color: var(--apple-blue-dark-link);
+  border-color: var(--apple-blue-dark-link);
+}
+
+.apple-btn-outline-dark:hover {
+  background-color: var(--apple-blue);
+  border-color: var(--apple-blue);
+  color: #ffffff;
+}
+
+.apple-btn-sm {
+  font-size: 14px;
+  line-height: 1.42859;
+  padding: 7px 16px;
+}
+
+.apple-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--apple-blue-link);
+  font-size: 17px;
+  font-weight: 400;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.apple-inline-link:hover {
+  text-decoration: underline;
+}
+
+.apple-inline-link.dark {
+  color: var(--apple-blue-dark-link);
+}
+
+/* Section Separator Rhythm matching Apple India */
+.apple-section-gap {
+  margin-bottom: var(--apple-grid-gap);
+}
+
+/* Toast Notification */
+.apple-toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1200;
+  background: rgba(29, 29, 31, 0.92);
+  color: #f5f5f7;
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  padding: 11px 20px;
+  border-radius: var(--apple-radius-pill);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  animation: toastIn 0.25s var(--apple-spring);
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media print {
+  .no-print,
+  .app-shell > main {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+}

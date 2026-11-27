@@ -1,0 +1,482 @@
+.tasksphere-hero {
+  background-color: var(--apple-bg-light);
+  color: var(--apple-text-dark);
+  padding: 64px 22px 54px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tasksphere-header {
+  max-width: 720px;
+}
+
+.tasksphere-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--apple-blue-link);
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+
+.tasksphere-title {
+  font-size: clamp(38px, 4.8vw, 56px);
+  color: var(--apple-text-dark);
+}
+
+.tasksphere-tagline {
+  margin-top: 8px;
+  font-size: clamp(20px, 2.3vw, 27px);
+  color: var(--apple-text-dark);
+}
+
+.tasksphere-stack {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--apple-text-muted);
+}
+
+.tasksphere-cta {
+  margin-top: 20px;
+}
+
+/* Studio Display macOS Frame */
+.tasksphere-device-frame {
+  width: 100%;
+  max-width: 1040px;
+  margin-top: 34px;
+  text-align: left;
+}
+
+.mac-window {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.09),
+    0 4px 16px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.mac-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #fbfbfd;
+  border-bottom: 1px solid var(--apple-border-light);
+}
+
+.mac-traffic-lights {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mac-traffic-lights span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.tl-red {
+  background: #ff5f57;
+}
+.tl-yellow {
+  background: #febc2e;
+}
+.tl-green {
+  background: #28c840;
+}
+
+.mac-org-switch {
+  display: inline-flex;
+  background: #ececef;
+  padding: 3px;
+  border-radius: 980px;
+  gap: 2px;
+}
+
+.org-pill {
+  border: none;
+  background: transparent;
+  padding: 5px 12px;
+  border-radius: 980px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--apple-text-muted);
+  cursor: pointer;
+  transition: all 0.2s var(--apple-ease);
+}
+
+.org-pill.active {
+  background: #ffffff;
+  color: var(--apple-text-dark);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mac-rbac-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--apple-text-muted);
+}
+
+.rbac-pill {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  color: var(--apple-text-dark);
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 980px;
+  cursor: pointer;
+}
+
+.rbac-pill.active {
+  background: var(--apple-text-dark);
+  color: #ffffff;
+  border-color: var(--apple-text-dark);
+}
+
+.ts-telemetry-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--apple-border-light);
+  background: #ffffff;
+}
+
+.ts-progress-wrap {
+  flex: 1;
+  min-width: 220px;
+}
+
+.ts-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: var(--apple-text-dark);
+}
+
+.ts-progress-labels span {
+  color: var(--apple-text-muted);
+}
+
+.ts-progress-track {
+  height: 7px;
+  background: #e8e8ed;
+  border-radius: 980px;
+  overflow: hidden;
+}
+
+.ts-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0071e3, #34c759);
+  border-radius: 980px;
+  transition: width 0.35s var(--apple-spring);
+}
+
+.ts-telemetry-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ts-overdue-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 980px;
+}
+
+.ts-overdue-badge.warn {
+  background: rgba(255, 59, 48, 0.1);
+  color: #d70015;
+}
+
+.ts-overdue-badge.clear {
+  background: rgba(52, 199, 89, 0.12);
+  color: #1d7a36;
+}
+
+.ts-inngest-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: var(--apple-blue);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 980px;
+  cursor: pointer;
+  transition: background-color 0.2s var(--apple-ease);
+}
+
+.ts-inngest-btn:hover {
+  background: var(--apple-blue-hover);
+}
+
+.ts-inngest-btn.restricted {
+  background: #e8e8ed;
+  color: var(--apple-text-muted);
+}
+
+.ts-workspace-body {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  background: #f9f9fb;
+}
+
+.ts-kanban-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px;
+}
+
+.ts-column {
+  background: #f1f1f4;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 220px;
+}
+
+.ts-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--apple-text-muted);
+  margin-bottom: 10px;
+  padding: 0 2px;
+}
+
+.ts-count {
+  background: rgba(0, 0, 0, 0.07);
+  color: var(--apple-text-dark);
+  padding: 1px 7px;
+  border-radius: 980px;
+  font-size: 11px;
+}
+
+.ts-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ts-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 11px;
+  border: 1.5px solid transparent;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: border-color 0.18s var(--apple-ease), transform 0.18s var(--apple-ease);
+}
+
+.ts-card:hover {
+  transform: translateY(-1px);
+}
+
+.ts-card.is-selected {
+  border-color: var(--apple-blue);
+}
+
+.ts-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.ts-task-id {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--apple-text-muted);
+}
+
+.ts-overdue-tag {
+  font-size: 10px;
+  font-weight: 600;
+  color: #d70015;
+  background: rgba(255, 59, 48, 0.1);
+  padding: 1px 6px;
+  border-radius: 980px;
+}
+
+.ts-task-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--apple-text-dark);
+  line-height: 1.32;
+}
+
+.ts-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ts-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--apple-text-muted);
+}
+
+.ts-move-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: none;
+  background: #f5f5f7;
+  color: var(--apple-blue-link);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 980px;
+  cursor: pointer;
+}
+
+.ts-move-btn:hover {
+  background: var(--apple-blue);
+  color: #ffffff;
+}
+
+/* Threaded Comments Inspector */
+.ts-inspector {
+  background: #ffffff;
+  border-left: 1px solid var(--apple-border-light);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ts-inspector-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: var(--apple-text-muted);
+  margin-bottom: 4px;
+}
+
+.ts-inspector-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--apple-text-dark);
+}
+
+.ts-comments-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.ts-comment-bubble {
+  background: #f5f5f7;
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.ts-comment-author {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--apple-blue-link);
+  margin-bottom: 2px;
+}
+
+.ts-comment-bubble p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--apple-text-dark);
+  line-height: 1.35;
+}
+
+.ts-comment-form {
+  display: flex;
+  gap: 6px;
+}
+
+.ts-comment-form input {
+  flex: 1;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 980px;
+  padding: 7px 12px;
+  font-size: 12px;
+  background: #fbfbfd;
+}
+
+.ts-comment-form button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: var(--apple-blue);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mac-statusbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  background: #fbfbfd;
+  border-top: 1px solid var(--apple-border-light);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--apple-text-muted);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #30d158;
+}
+
+@media (max-width: 900px) {
+  .ts-workspace-body {
+    grid-template-columns: 1fr;
+  }
+  .ts-inspector {
+    border-left: none;
+    border-top: 1px solid var(--apple-border-light);
+  }
+}
+
+@media (max-width: 680px) {
+  .ts-kanban-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

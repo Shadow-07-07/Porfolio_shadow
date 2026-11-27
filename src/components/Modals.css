@@ -1,0 +1,375 @@
+.apple-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(0, 0, 0, 0.54);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: modalFade 0.22s var(--apple-ease);
+}
+
+@keyframes modalFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.apple-modal-card {
+  width: 100%;
+  max-width: 720px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: #ffffff;
+  color: var(--apple-text-dark);
+  border-radius: var(--apple-radius-modal);
+  padding: 28px;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.28);
+  animation: modalRise 0.28s var(--apple-spring);
+}
+
+@keyframes modalRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.apple-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.modal-eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--apple-blue-link);
+  margin-bottom: 4px;
+}
+
+.modal-title {
+  font-size: clamp(24px, 3vw, 32px);
+}
+
+.modal-close-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: #f5f5f7;
+  color: var(--apple-text-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.modal-close-btn:hover {
+  background: #e8e8ed;
+}
+
+.modal-stack {
+  margin: 10px 0 18px;
+  font-size: 13.5px;
+  color: var(--apple-text-muted);
+}
+
+.modal-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--apple-text-muted);
+  margin-bottom: 8px;
+}
+
+.modal-flow-section {
+  background: #f5f5f7;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.modal-flow-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-flow-node {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 6px 11px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.modal-flow-arrow {
+  color: var(--apple-blue-link);
+}
+
+.modal-highlights {
+  margin-bottom: 18px;
+}
+
+.modal-highlights ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13.5px;
+  line-height: 1.48;
+}
+
+.modal-highlights li svg {
+  color: var(--apple-blue-link);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.modal-spec-grid {
+  border-top: 1px solid var(--apple-border-light);
+  margin-bottom: 20px;
+}
+
+.modal-spec-row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--apple-border-light);
+  font-size: 13px;
+}
+
+.spec-key {
+  font-weight: 600;
+  color: var(--apple-text-dark);
+}
+
+.spec-val {
+  color: var(--apple-text-muted);
+}
+
+.modal-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Spotlight Search */
+.spotlight-card {
+  width: 100%;
+  max-width: 620px;
+  background: rgba(251, 251, 253, 0.96);
+  backdrop-filter: saturate(180%) blur(24px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+  animation: modalRise 0.24s var(--apple-spring);
+}
+
+.spotlight-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--apple-border-light);
+  color: var(--apple-text-muted);
+}
+
+.spotlight-input-wrap input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: var(--apple-text-dark);
+  outline: none;
+}
+
+.spotlight-results {
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.spotlight-empty {
+  margin: 24px 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--apple-text-muted);
+}
+
+.spotlight-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--apple-text-dark);
+  transition: background-color 0.16s var(--apple-ease);
+}
+
+.spotlight-row:hover {
+  background: rgba(0, 113, 227, 0.08);
+}
+
+.spotlight-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spotlight-cat {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--apple-blue-link);
+}
+
+.spotlight-row strong {
+  font-size: 14px;
+}
+
+.spotlight-sub {
+  font-size: 12px;
+  color: var(--apple-text-muted);
+}
+
+/* Resume Modal */
+.resume-contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+
+.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--apple-border-light);
+  background: #f5f5f7;
+  color: var(--apple-text-dark);
+  padding: 7px 12px;
+  border-radius: 980px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.contact-chip:hover {
+  border-color: var(--apple-blue);
+}
+
+.resume-section-block {
+  margin-bottom: 16px;
+}
+
+.resume-edu-line {
+  margin: 0;
+  font-size: 13.5px;
+}
+
+.resume-skills-compact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+}
+
+.resume-skills-compact span {
+  color: var(--apple-text-muted);
+}
+
+.resume-projects-compact {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.resume-proj-item {
+  background: #f5f5f7;
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.resume-proj-item span {
+  color: var(--apple-text-muted);
+  font-size: 11px;
+}
+
+.resume-achievements-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resume-ach-pill {
+  background: #f5f5f7;
+  padding: 6px 11px;
+  border-radius: 980px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .modal-spec-row {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+  .resume-projects-compact {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .apple-modal-backdrop {
+    position: static;
+    background: #ffffff;
+    backdrop-filter: none;
+    padding: 0;
+  }
+  .apple-modal-card {
+    max-width: 100%;
+    max-height: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}
